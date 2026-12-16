@@ -1,11 +1,11 @@
 {
-  "sync_timestamp": "2026-12-16T02:33:22.332465+00:00",
+  "sync_timestamp": "2026-12-16T17:29:25.668555+00:00",
   "canonical": {
     "version": "10.44.0",
     "phase": 233,
     "hard_class_count": 954,
     "innovations": 138,
-    "sha": "4829583"
+    "sha": "28e05de"
   },
   "surfaces": [
     {
@@ -32,8 +32,6 @@
       "file": "governance/report_version.json",
       "changed": true,
       "ops": [
-        "updated date",
-        "updated last_sync_date",
         "updated last_sync_sha"
       ]
     },
@@ -49,5 +47,5 @@
     }
   ],
   "total_changed": 1,
-  "digest": "35026aa20dae2c53"
+  "digest": "b79a66fb73730de4"
 }
