@@ -1,11 +1,11 @@
 {
-  "sync_timestamp": "2026-12-17T13:39:19.440869+00:00",
+  "sync_timestamp": "2026-12-18T13:12:36.218018+00:00",
   "canonical": {
     "version": "10.44.0",
     "phase": 233,
     "hard_class_count": 954,
     "innovations": 138,
-    "sha": "dfd7f16"
+    "sha": "5031387"
   },
   "surfaces": [
     {
@@ -49,5 +49,5 @@
     }
   ],
   "total_changed": 1,
-  "digest": "812cab5bfbc04241"
+  "digest": "afb3bbed779239c7"
 }
